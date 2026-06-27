@@ -1,0 +1,14 @@
+<root>
+    <fatura>
+        <data>2026-06-27</data>
+        <valor>1500.00</valor>
+    </fatura>
+    <fatura>
+        <data>2026-06-27</data>
+        <valor>2000.00</valor>
+    </fatura>
+    <fatura>
+        <data>2026-06-27</data>
+        <valor>3500.00</valor>
+    </fatura>
+</root>
